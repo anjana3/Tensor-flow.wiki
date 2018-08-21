@@ -21,3 +21,7 @@
 **(link for use the tensor board)**
 
 > > https://learningtensorflow.com/Visualisation/
+
+**(link for simple making of tensorboard)**
+
+> http://fizzylogic.nl/2017/05/08/monitor-progress-of-your-keras-based-neural-network-using-tensorboard/
