@@ -25,3 +25,8 @@
 **(link for simple making of tensorboard)**
 
 > http://fizzylogic.nl/2017/05/08/monitor-progress-of-your-keras-based-neural-network-using-tensorboard/
+
+
+**(best to know before getting into tensor flow**********)**
+
+> https://tensorflow.rstudio.com/tensorflow/articles/using_tensorflow_api.html
