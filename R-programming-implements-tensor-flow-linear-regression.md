@@ -5,3 +5,7 @@
 (Finally... Deep Learning with Keras and Tensorflow in R and PYTHON)
 
 > https://www.linkedin.com/pulse/finally-deep-learning-keras-tensorflow-r-richard-wanjohi-ph-d/
+
+**(code to build in r-programming with tensor flow)**
+
+> http://blogs.rstudio.com/tensorflow/posts/2018-01-11-keras-customer-churn/
