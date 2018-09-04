@@ -1,3 +1,7 @@
 **(link to see the code for the  tensor flow linear regression)**
 
 > https://www.r-exercises.com/2018/02/04/linear-regression-in-tensorflow/
+
+(Finally... Deep Learning with Keras and Tensorflow in R and PYTHON)
+
+> https://www.linkedin.com/pulse/finally-deep-learning-keras-tensorflow-r-richard-wanjohi-ph-d/
