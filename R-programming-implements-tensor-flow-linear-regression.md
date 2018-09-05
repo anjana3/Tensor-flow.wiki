@@ -9,3 +9,7 @@
 **(code to build in r-programming with tensor flow)**
 
 > http://blogs.rstudio.com/tensorflow/posts/2018-01-11-keras-customer-churn/
+
+**(it has keras tensor flow regression and classifcation with code *******)**
+
+> https://keras.rstudio.com/
