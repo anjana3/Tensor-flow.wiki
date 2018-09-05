@@ -13,3 +13,4 @@
 **(it has keras tensor flow regression and classifcation with code *******)**
 
 > https://keras.rstudio.com/
+> https://keras.rstudio.com/articles/tutorial_basic_regression.html
