@@ -30,3 +30,7 @@
 **(best to know before getting into tensor flow**********)**
 
 > https://tensorflow.rstudio.com/tensorflow/articles/using_tensorflow_api.html
+
+**(it has unique desigining of tensor flow ***)**
+
+> https://www.kdnuggets.com/2018/09/ultimate-guide-tensorflow.html
